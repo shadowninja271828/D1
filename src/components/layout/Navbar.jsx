@@ -4,6 +4,7 @@ import { AnimatePresence, m } from 'framer-motion'
 import { Menu, X, Phone, ArrowUpRight } from 'lucide-react'
 import Logo from '../ui/Logo.jsx'
 import Button from '../ui/Button.jsx'
+import ThemeToggle from '../ui/ThemeToggle.jsx'
 import { WhatsAppIcon } from '../ui/BrandIcons.jsx'
 import { NAV_LINKS, SITE, waLink } from '../../data/site.js'
 
@@ -78,6 +79,7 @@ export default function Navbar() {
         </ul>
 
         <div className="flex items-center gap-2">
+          <ThemeToggle />
           <a
             href={SITE.phoneHref}
             className="hidden h-10 w-10 place-items-center rounded-full border border-line text-bone/80 transition-colors hover:border-blaze hover:text-blaze lg:grid"
