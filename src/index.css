@@ -7,8 +7,8 @@
   --color-line: #2a2a2e;
   --color-bone: #f3efe6;
   --color-bone-dark: #e6e0d3;
-  --color-blaze: #a855f7;
-  --color-blaze-dark: #9333ea;
+  --color-blaze: #b829ff;
+  --color-blaze-dark: #9c14e0;
   --color-mute: #a3a09a;
 
   --font-display: 'Anton', Impact, 'Arial Narrow', sans-serif;
@@ -27,13 +27,6 @@
 }
 
 @layer base {
-  /* Slightly lower violet saturation on mobile (< 768px) for OLED eye comfort */
-  @media (width < 48rem) {
-    :root {
-      --color-blaze: #9b6bd4;
-      --color-blaze-dark: #8454bd;
-    }
-  }
   html {
     scroll-behavior: smooth;
     -webkit-tap-highlight-color: transparent;
