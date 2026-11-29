@@ -27,6 +27,13 @@
 }
 
 @layer base {
+  /* Slightly lower violet saturation on mobile (< 768px) for OLED eye comfort */
+  @media (width < 48rem) {
+    :root {
+      --color-blaze: #9b6bd4;
+      --color-blaze-dark: #8454bd;
+    }
+  }
   html {
     scroll-behavior: smooth;
     -webkit-tap-highlight-color: transparent;
