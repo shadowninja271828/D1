@@ -35,16 +35,18 @@ export default function Navbar() {
     }
   }, [open])
 
-  const solid = scrolled || open
-
   return (
     <header
-      className={`fixed inset-x-0 top-0 z-50 transition-[background-color,border-color,backdrop-filter] duration-300 ${
-        solid ? 'border-b border-line bg-ink/90 backdrop-blur-md' : 'border-b border-transparent bg-transparent'
+      className={`fixed inset-x-0 top-0 z-50 transition-[background-color,border-color] duration-300 ${
+        open
+          ? 'border-b border-line bg-ink'
+          : scrolled
+            ? 'border-b border-line bg-ink/90 backdrop-blur-md'
+            : 'border-b border-transparent bg-transparent'
       }`}
     >
       <nav className="container-x flex h-[72px] items-center justify-between" aria-label="Main navigation">
-        <Logo />
+        <Logo onClick={() => setOpen(false)} />
 
         <ul className="hidden items-center gap-1 md:flex">
           {NAV_LINKS.map((link) => (
@@ -89,7 +91,7 @@ export default function Navbar() {
           <button
             type="button"
             onClick={() => setOpen((v) => !v)}
-            className="grid h-11 w-11 place-items-center rounded-full border border-line text-bone md:hidden"
+            className="relative z-10 grid h-11 w-11 place-items-center rounded-full border border-line bg-coal/80 text-bone transition-colors hover:border-blaze hover:text-blaze md:hidden"
             aria-label={open ? 'Close menu' : 'Open menu'}
             aria-expanded={open}
             aria-controls="mobile-menu"
@@ -108,7 +110,7 @@ export default function Navbar() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -12 }}
             transition={{ duration: 0.25, ease: 'easeOut' }}
-            className="fixed inset-x-0 top-[72px] bottom-0 overflow-y-auto bg-ink md:hidden"
+            className="fixed inset-x-0 top-[72px] bottom-0 z-50 h-[calc(100dvh-72px)] overflow-y-auto border-t border-line bg-ink md:hidden"
           >
             <div className="container-x flex min-h-full flex-col py-8">
               <ul className="flex flex-col">
@@ -123,6 +125,7 @@ export default function Navbar() {
                     <NavLink
                       to={link.to}
                       end={link.to === '/'}
+                      onClick={() => setOpen(false)}
                       className={({ isActive }) =>
                         `flex items-center justify-between py-5 font-display text-4xl uppercase ${
                           isActive ? 'text-blaze' : 'text-bone'
@@ -137,10 +140,10 @@ export default function Navbar() {
               </ul>
 
               <div className="mt-auto flex flex-col gap-3 pt-10">
-                <Button href={waLink()} size="lg" className="w-full">
+                <Button href={waLink()} size="lg" className="w-full" onClick={() => setOpen(false)}>
                   <WhatsAppIcon /> Book Free Trial
                 </Button>
-                <Button href={SITE.phoneHref} variant="outline" size="lg" className="w-full">
+                <Button href={SITE.phoneHref} variant="outline" size="lg" className="w-full" onClick={() => setOpen(false)}>
                   <Phone className="h-5 w-5" /> {SITE.phoneDisplay}
                 </Button>
                 <p className="mt-4 text-center text-sm text-mute">
