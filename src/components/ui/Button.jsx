@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom'
 
 const VARIANTS = {
-  primary: 'bg-blaze text-ink hover:bg-bone shadow-[0_10px_30px_-10px_rgba(255,90,31,0.6)]',
+  primary: 'bg-blaze text-white hover:bg-blaze-dark shadow-[0_10px_30px_-10px_rgba(168,85,247,0.6)]',
   outline: 'border border-bone/25 text-bone hover:border-bone hover:bg-bone hover:text-ink',
   dark: 'bg-ink text-bone hover:bg-coal hover:text-blaze',
   inverse: 'border border-ink/25 text-ink hover:bg-ink hover:text-bone',

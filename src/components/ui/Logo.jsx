@@ -11,12 +11,16 @@ export function TridentMark({ className = 'h-6 w-6' }) {
 export default function Logo({ onClick }) {
   return (
     <Link to="/" onClick={onClick} className="group flex items-center gap-2.5" aria-label="Trident Fitness — home">
-      <span className="grid h-10 w-10 place-items-center rounded-lg bg-blaze text-ink transition-transform duration-300 group-hover:-rotate-6">
-        <TridentMark className="h-6 w-6" />
+      <span className="grid h-10 w-10 place-items-center overflow-hidden rounded-lg border border-blaze/40 bg-coal transition-transform duration-300 group-hover:-rotate-6">
+        <img
+          src={`${import.meta.env.BASE_URL}trident-logo.jpg`}
+          alt="Trident Fitness Icon"
+          className="h-full w-full scale-125 object-cover"
+        />
       </span>
       <span className="leading-none">
         <span className="block font-display text-xl tracking-wide uppercase">Trident</span>
-        <span className="block text-[10px] font-semibold tracking-[0.35em] text-mute uppercase">Fitness</span>
+        <span className="block text-[10px] font-semibold tracking-[0.35em] text-blaze uppercase">Fitness</span>
       </span>
     </Link>
   )
