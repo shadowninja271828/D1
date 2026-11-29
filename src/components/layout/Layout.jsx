@@ -4,6 +4,7 @@ import Navbar from './Navbar.jsx'
 import Footer from './Footer.jsx'
 import ScrollManager from './ScrollManager.jsx'
 import WhatsAppFloat from '../ui/WhatsAppFloat.jsx'
+import ConsentBanner from '../ui/ConsentBanner.jsx'
 import PageLoader from '../ui/PageLoader.jsx'
 
 export default function Layout() {
@@ -24,6 +25,7 @@ export default function Layout() {
       </main>
       <Footer />
       <WhatsAppFloat />
+      <ConsentBanner />
     </div>
   )
 }

@@ -28,6 +28,17 @@ export const SITE = {
     facebook: 'https://facebook.com/',
     youtube: 'https://youtube.com/',
   },
+  grievanceOfficer: {
+    name: 'Subhajit Chatterjee',
+    designation: 'Data Protection & Grievance Officer',
+    email: 'grievance@tridentfitness.in',
+    phoneDisplay: '+91 98300 00000',
+    phoneHref: 'tel:+919830000000',
+    responseSlaDays: 7,
+    resolutionSlaDays: 30,
+    address: 'Station Road, Near Tarakeswar Railway Station, Tarakeswar, Hooghly, West Bengal 712410',
+  },
+  privacyNoticeVersion: '1.0 (DPDP-2023)',
 }
 
 export const NAV_LINKS = [
