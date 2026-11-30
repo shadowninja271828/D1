@@ -1,5 +1,6 @@
 import { Suspense } from 'react'
 import { Outlet } from 'react-router-dom'
+import { SpeedInsights } from '@vercel/speed-insights/react'
 import Navbar from './Navbar.jsx'
 import Footer from './Footer.jsx'
 import ScrollManager from './ScrollManager.jsx'
@@ -26,6 +27,7 @@ export default function Layout() {
       <Footer />
       <WhatsAppFloat />
       <ConsentBanner />
+      <SpeedInsights />
     </div>
   )
 }
