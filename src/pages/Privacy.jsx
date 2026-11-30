@@ -301,10 +301,15 @@ export default function Privacy() {
               </div>
               <div>
                 <p className="text-xs text-mute uppercase">Postal Address</p>
-                <p className="mt-1 flex items-start gap-1.5 text-xs text-bone/85">
+                <a
+                  href={SITE.mapDirectionsUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-1 flex items-start gap-1.5 text-xs text-bone/85 transition-colors hover:text-blaze"
+                >
                   <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-blaze" />
                   <span>{go.address}</span>
-                </p>
+                </a>
               </div>
             </div>
           </article>

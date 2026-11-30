@@ -17,7 +17,7 @@ export default function Footer() {
   const go = SITE.grievanceOfficer
 
   return (
-    <footer className="border-t border-line bg-coal">
+    <footer className="border-t border-line bg-coal pb-24 sm:pb-0">
       <div className="container-x grid gap-12 py-16 sm:grid-cols-2 lg:grid-cols-12">
         <div className="lg:col-span-3">
           <Logo />

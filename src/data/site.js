@@ -49,5 +49,5 @@ export const NAV_LINKS = [
 ]
 
 export const waLink = (
-  message = `Hi Trident Fitness! I'd like to book my FREE trial session. Please share the available slots.`,
+  message = "Hi Trident Fitness, I'd like to book a free trial session.",
 ) => `https://wa.me/${SITE.whatsappNumber}?text=${encodeURIComponent(message)}`

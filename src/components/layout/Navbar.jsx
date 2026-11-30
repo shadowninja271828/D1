@@ -78,22 +78,26 @@ export default function Navbar() {
           ))}
         </ul>
 
-        <div className="flex items-center gap-2">
-          <ThemeToggle />
+        <div className="flex shrink-0 items-center gap-1.5 sm:gap-2">
+          <ThemeToggle className="h-9 w-9 shrink-0 sm:h-10 sm:w-10" />
           <a
             href={SITE.phoneHref}
-            className="hidden h-10 w-10 place-items-center rounded-full border border-line text-bone/80 transition-colors hover:border-blaze hover:text-blaze lg:grid"
+            className="hidden h-10 w-10 shrink-0 place-items-center rounded-full border border-line text-bone/80 transition-colors hover:border-blaze hover:text-blaze lg:grid"
             aria-label={`Call ${SITE.phoneDisplay}`}
           >
             <Phone className="h-4 w-4" />
           </a>
-          <Button href={waLink()} size="sm" className="hidden sm:inline-flex">
+          <Button
+            href={waLink()}
+            size="sm"
+            className="h-9 px-3 text-[11px] whitespace-nowrap max-[360px]:px-2.5 max-[360px]:text-[10px] sm:h-10 sm:px-4 sm:text-sm"
+          >
             Book Free Trial
           </Button>
           <button
             type="button"
             onClick={() => setOpen((v) => !v)}
-            className="relative z-10 grid h-11 w-11 place-items-center rounded-full border border-line bg-coal/80 text-bone transition-colors hover:border-blaze hover:text-blaze md:hidden"
+            className="relative z-10 grid h-10 w-10 shrink-0 place-items-center rounded-full border border-line bg-coal/80 text-bone transition-colors hover:border-blaze hover:text-blaze sm:h-11 sm:w-11 md:hidden"
             aria-label={open ? 'Close menu' : 'Open menu'}
             aria-expanded={open}
             aria-controls="mobile-menu"
@@ -112,7 +116,7 @@ export default function Navbar() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -12 }}
             transition={{ duration: 0.25, ease: 'easeOut' }}
-            className="fixed inset-x-0 top-[72px] bottom-0 z-50 h-[calc(100dvh-72px)] overflow-y-auto border-t border-line bg-ink md:hidden"
+            className="fixed inset-x-0 top-[72px] bottom-0 z-50 h-mobile-drawer overflow-y-auto border-t border-line bg-ink md:hidden"
           >
             <div className="container-x flex min-h-full flex-col py-8">
               <ul className="flex flex-col">
@@ -148,9 +152,15 @@ export default function Navbar() {
                 <Button href={SITE.phoneHref} variant="outline" size="lg" className="w-full" onClick={() => setOpen(false)}>
                   <Phone className="h-5 w-5" /> {SITE.phoneDisplay}
                 </Button>
-                <p className="mt-4 text-center text-sm text-mute">
+                <a
+                  href={SITE.mapDirectionsUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => setOpen(false)}
+                  className="mt-4 block text-center text-sm text-mute transition-colors hover:text-blaze"
+                >
                   {SITE.address.line1}, Tarakeswar
-                </p>
+                </a>
               </div>
             </div>
           </m.div>

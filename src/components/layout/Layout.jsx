@@ -11,7 +11,7 @@ import ErrorBoundary from '../ui/ErrorBoundary.jsx'
 
 export default function Layout() {
   return (
-    <div className="flex min-h-svh flex-col overflow-x-clip">
+    <div className="flex min-h-dvh-safe max-w-[100vw] flex-col overflow-x-hidden">
       <a
         href="#main"
         className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[60] focus:rounded-full focus:bg-blaze focus:px-4 focus:py-2 focus:text-ink"

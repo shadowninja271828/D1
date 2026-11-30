@@ -10,8 +10,8 @@ export function TridentMark({ className = 'h-6 w-6' }) {
 
 export default function Logo({ onClick }) {
   return (
-    <Link to="/" onClick={onClick} className="group flex items-center gap-2.5" aria-label="Trident Fitness — home">
-      <span className="grid h-10 w-10 place-items-center overflow-hidden rounded-lg border border-blaze/40 bg-coal transition-transform duration-300 group-hover:-rotate-6">
+    <Link to="/" onClick={onClick} className="group flex shrink-0 items-center gap-2 sm:gap-2.5" aria-label="Trident Fitness — home">
+      <span className="grid h-9 w-9 shrink-0 place-items-center overflow-hidden rounded-lg border border-blaze/40 bg-coal transition-transform duration-300 group-hover:-rotate-6 sm:h-10 sm:w-10">
         <img
           src={`${import.meta.env.BASE_URL}trident-logo.jpg`}
           alt="Trident Fitness Icon"

@@ -22,7 +22,7 @@ const fadeUp = (delay) => ({
 
 export default function Hero() {
   return (
-    <section className="relative isolate flex min-h-svh items-center overflow-hidden pt-28 pb-16 lg:pt-32">
+    <section className="relative isolate flex min-h-dvh-safe items-center overflow-hidden pt-28 pb-20 sm:pb-16 lg:pt-32">
       {/* Background layers */}
       <div className="absolute inset-0 -z-10 lg:hidden">
         <SmartImage src={HERO_IMG} alt="" eager className="h-full w-full opacity-25" />

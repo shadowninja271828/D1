@@ -20,7 +20,7 @@ const SIZES = {
  * an external <a> when `href` is given, otherwise a <button>.
  */
 export default function Button({ to, href, variant = 'primary', size = 'md', className = '', children, ...props }) {
-  const cls = `inline-flex items-center justify-center gap-2 rounded-full font-semibold tracking-wide uppercase transition-colors duration-200 active:scale-[0.98] disabled:opacity-60 disabled:pointer-events-none ${VARIANTS[variant]} ${SIZES[size]} ${className}`
+  const cls = `inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-full font-semibold tracking-wide uppercase transition-colors duration-200 active:scale-[0.98] disabled:opacity-60 disabled:pointer-events-none ${VARIANTS[variant]} ${SIZES[size]} ${className}`
 
   if (to) {
     return (

@@ -50,11 +50,21 @@ export default function ContactInfo() {
 
       <div className="flex gap-4 rounded-3xl border border-line bg-coal p-6 sm:col-span-2">
         <MapPin className="mt-0.5 h-5 w-5 shrink-0 text-blaze" />
-        <div className="text-sm">
-          <p className="font-semibold text-bone">{SITE.address.line1}</p>
-          <p className="text-mute">{SITE.address.line2}</p>
-          <a href={`mailto:${SITE.email}`} className="mt-3 inline-flex items-center gap-2 text-mute hover:text-blaze">
-            <Mail className="h-4 w-4" /> {SITE.email}
+        <div className="min-w-0 text-sm">
+          <a
+            href={SITE.mapDirectionsUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="block transition-colors hover:text-blaze"
+          >
+            <p className="font-semibold text-bone">{SITE.address.line1}</p>
+            <p className="text-mute">{SITE.address.line2}</p>
+          </a>
+          <a
+            href={`mailto:${SITE.email}`}
+            className="mt-3 inline-flex items-center gap-2 break-all text-mute hover:text-blaze"
+          >
+            <Mail className="h-4 w-4 shrink-0" /> {SITE.email}
           </a>
         </div>
       </div>

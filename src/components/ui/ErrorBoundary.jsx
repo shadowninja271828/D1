@@ -42,7 +42,7 @@ export default class ErrorBoundary extends Component {
     return (
       <div
         role="alert"
-        className="flex min-h-svh flex-col items-center justify-center bg-ink px-6 py-16 text-center text-bone"
+        className="flex min-h-dvh-safe flex-col items-center justify-center bg-ink px-6 py-16 text-center text-bone"
       >
         <div className="max-w-lg rounded-3xl border border-line bg-coal p-8 shadow-2xl">
           <span className="mx-auto grid h-14 w-14 place-items-center rounded-2xl bg-blaze/15 text-blaze">
