@@ -29,7 +29,7 @@ export default function Hero() {
         <div className="absolute inset-0 bg-gradient-to-b from-ink/70 via-ink/85 to-ink" />
       </div>
       <div className="absolute inset-0 -z-10 bg-hatch" />
-      <div className="absolute top-1/3 -left-40 -z-10 h-[28rem] w-[28rem] rounded-full bg-blaze/15 blur-[140px]" />
+      <div className="absolute top-1/3 -left-40 -z-10 h-[28rem] w-[28rem] rounded-full bg-blaze/10 blur-[110px]" />
       <span
         aria-hidden="true"
         className="text-outline pointer-events-none absolute -bottom-6 left-1/2 -z-10 -translate-x-1/2 font-display text-[22vw] leading-none whitespace-nowrap text-bone/[0.05] uppercase select-none"

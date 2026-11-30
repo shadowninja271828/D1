@@ -7,6 +7,7 @@ import ScrollManager from './ScrollManager.jsx'
 import WhatsAppFloat from '../ui/WhatsAppFloat.jsx'
 import ConsentBanner from '../ui/ConsentBanner.jsx'
 import PageLoader from '../ui/PageLoader.jsx'
+import ErrorBoundary from '../ui/ErrorBoundary.jsx'
 
 export default function Layout() {
   return (
@@ -20,9 +21,11 @@ export default function Layout() {
       <ScrollManager />
       <Navbar />
       <main id="main" className="flex-1">
-        <Suspense fallback={<PageLoader />}>
-          <Outlet />
-        </Suspense>
+        <ErrorBoundary>
+          <Suspense fallback={<PageLoader />}>
+            <Outlet />
+          </Suspense>
+        </ErrorBoundary>
       </main>
       <Footer />
       <WhatsAppFloat />

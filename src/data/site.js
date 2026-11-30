@@ -15,7 +15,7 @@ export const SITE = {
     line2: 'Tarakeswar, Hooghly, West Bengal 712410',
   },
   mapEmbedUrl:
-    'https://www.google.com/maps?q=Tarakeswar+Railway+Station,+West+Bengal&z=15&output=embed',
+    'https://maps.google.com/maps?q=Tarakeswar+Railway+Station,+West+Bengal&t=&z=15&ie=UTF8&iwloc=&output=embed',
   mapDirectionsUrl: 'https://www.google.com/maps/dir/?api=1&destination=Tarakeswar+Railway+Station,+West+Bengal',
   rating: { score: '4.9', count: '380+' },
   hours: [

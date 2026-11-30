@@ -4,6 +4,7 @@ import Button from '../ui/Button.jsx'
 import { WhatsAppIcon } from '../ui/BrandIcons.jsx'
 import { SITE, waLink } from '../../data/site.js'
 import { getConsentRecords, withdrawAllConsents, recordConsent } from '../../utils/consent.js'
+import { openExternalUrl } from '../../utils/browser.js'
 
 const REQUEST_TYPES = [
   {
@@ -107,9 +108,11 @@ export default function DataRightsForm() {
 
     if (channel === 'email') {
       const subject = encodeURIComponent(`DPDP Act Request [${ticket.consentId}] - ${form.requestType.toUpperCase()}`)
-      window.location.href = `mailto:${SITE.grievanceOfficer.email}?subject=${subject}&body=${encodeURIComponent(body)}`
+      openExternalUrl(`mailto:${SITE.grievanceOfficer.email}?subject=${subject}&body=${encodeURIComponent(body)}`, {
+        newTab: false,
+      })
     } else {
-      window.open(waLink(body), '_blank', 'noopener,noreferrer')
+      openExternalUrl(waLink(body))
     }
 
     setRecords(getConsentRecords())

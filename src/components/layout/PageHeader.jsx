@@ -7,7 +7,7 @@ export default function PageHeader({ title, accent, children, crumb }) {
   return (
     <section className="relative overflow-hidden border-b border-line bg-coal pt-36 pb-16 sm:pt-44 sm:pb-24">
       <div className="pointer-events-none absolute inset-0 bg-hatch" />
-      <div className="pointer-events-none absolute -top-32 -right-32 h-96 w-96 rounded-full bg-blaze/20 blur-[120px]" />
+      <div className="pointer-events-none absolute -top-32 -right-32 h-96 w-96 rounded-full bg-blaze/12 blur-[100px]" />
       <div className="container-x relative">
         <nav aria-label="Breadcrumb" className="mb-6 flex items-center gap-1.5 text-xs font-medium tracking-wider text-mute uppercase">
           <Link to="/" className="hover:text-bone">

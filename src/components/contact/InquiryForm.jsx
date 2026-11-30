@@ -6,6 +6,7 @@ import Button from '../ui/Button.jsx'
 import { PROGRAMS } from '../../data/programs.js'
 import { waLink } from '../../data/site.js'
 import { recordConsent } from '../../utils/consent.js'
+import { openExternalUrl } from '../../utils/browser.js'
 
 const INITIAL = {
   name: '',
@@ -92,7 +93,7 @@ export default function InquiryForm() {
       .filter(Boolean)
       .join('\n')
 
-    window.open(waLink(msg), '_blank', 'noopener,noreferrer')
+    openExternalUrl(waLink(msg))
     setSentReceipt(receipt)
     setValues(INITIAL)
   }
