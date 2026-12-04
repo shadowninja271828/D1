@@ -1,8 +1,8 @@
 import { SITE } from '../data/site.js'
 
-const CONSENT_RECORDS_KEY = 'trident-dpdp-consent-records'
-const TRACKER_PREFS_KEY = 'trident-dpdp-tracker-prefs'
-const EVENT_NAME = 'trident:dpdp-consent-change'
+const CONSENT_RECORDS_KEY = 'ironpeak-dpdp-consent-records'
+const TRACKER_PREFS_KEY = 'ironpeak-dpdp-tracker-prefs'
+const EVENT_NAME = 'ironpeak:dpdp-consent-change'
 
 /**
  * Generates a unique verifiable consent receipt ID per DPDP Act Section 6

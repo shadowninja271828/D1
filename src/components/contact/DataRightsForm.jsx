@@ -145,7 +145,7 @@ export default function DataRightsForm() {
           <div className="flex shrink-0 flex-wrap gap-2.5">
             <button
               type="button"
-              onClick={() => window.dispatchEvent(new CustomEvent('trident:open-consent-manager'))}
+              onClick={() => window.dispatchEvent(new CustomEvent('ironpeak:open-consent-manager'))}
               className="rounded-full border border-line bg-ink px-4 py-2.5 text-xs font-semibold text-bone transition-colors hover:border-blaze"
             >
               Manage Tracker Choices
@@ -323,7 +323,7 @@ export default function DataRightsForm() {
           <div>
             <h3 className="font-display text-2xl uppercase">Your Device Consent Receipts</h3>
             <p className="text-xs text-mute">
-              Local audit log of consent actions recorded on this browser (`localStorage: trident-dpdp-consent-records`).
+              Local audit log of consent actions recorded on this browser (`localStorage: ironpeak-dpdp-consent-records`).
             </p>
           </div>
           <span className="rounded-full border border-line bg-ink px-3 py-1 text-xs font-semibold text-blaze">

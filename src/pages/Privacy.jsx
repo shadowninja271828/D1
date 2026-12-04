@@ -31,7 +31,7 @@ const DATA_INVENTORY = [
   {
     category: 'Device & Browser Technical Data',
     elements:
-      'Local storage keys (`trident-theme`, `trident-dpdp-tracker-prefs`, `trident-dpdp-consent-records`); IP address & User-Agent headers when third-party CDNs or opt-in Google Maps are loaded',
+      'Local storage keys (`ironpeak-theme`, `ironpeak-dpdp-tracker-prefs`, `ironpeak-dpdp-consent-records`); IP address & User-Agent headers when third-party CDNs or opt-in Google Maps are loaded',
     purpose:
       'Remembering light/dark UI preference, storing verifiable DPDP consent receipts on-device, and rendering fonts/maps',
     lawfulBasis: 'Strictly necessary local storage / Explicit opt-in for Google Maps iframe',
@@ -69,7 +69,7 @@ const THIRD_PARTIES = [
 export default function Privacy() {
   usePageTitle(
     'Privacy Notice & DPDP Act Rights',
-    'Digital Personal Data Protection Act (DPDP Act, 2023) Privacy Notice, Data Principal Rights Form, and Grievance Officer contact for Trident Fitness Tarakeswar.',
+    'Digital Personal Data Protection Act (DPDP Act, 2023) Privacy Notice, Data Principal Rights Form, and Grievance Officer contact for IronPeak Fitness Pune.',
   )
 
   const go = SITE.grievanceOfficer
@@ -166,7 +166,7 @@ export default function Privacy() {
             <h2 className="mt-2 font-display text-3xl uppercase">Minors Under 18 Years of Age</h2>
             <p className="mt-3 text-sm leading-relaxed text-mute">
               Under the DPDP Act, a &ldquo;Child&rdquo; means an individual who has not completed 18 years of age. Since
-              Trident Fitness trains student athletes aged 15 and above:
+              IronPeak Fitness trains student athletes aged 15 and above:
             </p>
             <ul className="mt-4 list-disc space-y-2 pl-5 text-sm text-bone/85">
               <li>
@@ -175,7 +175,7 @@ export default function Privacy() {
                 behalf.
               </li>
               <li>
-                Before any minor under 18 is enrolled at the gym floor in Tarakeswar, <strong className="text-bone">verifiable parental/guardian consent</strong> is physically recorded and signed at the front desk.
+                Before any minor under 18 is enrolled at the gym floor in Kothrud, Pune, <strong className="text-bone">verifiable parental/guardian consent</strong> is physically recorded and signed at the front desk.
               </li>
               <li>
                 We do <strong className="text-bone">not</strong> undertake tracking, behavioural monitoring, or

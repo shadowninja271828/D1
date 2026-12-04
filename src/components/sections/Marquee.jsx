@@ -1,4 +1,4 @@
-import { TridentMark } from '../ui/Logo.jsx'
+import { BrandMark } from '../ui/Logo.jsx'
 
 const ITEMS = ['Kickboxing', 'CrossFit', 'HIIT', 'Calisthenics', 'Aerobics', 'Zumba', 'Adult Sports', 'Strength Training']
 
@@ -11,7 +11,7 @@ export default function Marquee() {
         {row.map((item, i) => (
           <span key={i} className="flex items-center gap-8 font-display text-2xl tracking-wide uppercase sm:text-3xl">
             {item}
-            <TridentMark className="h-5 w-5" />
+            <BrandMark className="h-5 w-5" />
           </span>
         ))}
       </div>

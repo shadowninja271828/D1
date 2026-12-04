@@ -11,15 +11,15 @@ import usePageTitle from '../hooks/usePageTitle.js'
 
 const COACHES = [
   {
-    name: 'Subhajit Chatterjee',
+    name: 'Rohan Kulkarni',
     role: 'Head Coach · CrossFit & Strength',
     cert: 'NSCA-CSCS · CrossFit Level 2',
     exp: '9 yrs experience',
     image: 'https://images.unsplash.com/photo-1567013127542-490d757e51fc?auto=format&fit=crop&w=700&q=70',
-    bio: 'Former state-level powerlifter who founded Trident in 2019 to bring structured strength and functional coaching to Hooghly.',
+    bio: 'Former state-level powerlifter who founded IronPeak in 2019 to bring structured strength and functional coaching to Pune.',
   },
   {
-    name: 'Arindam Roy',
+    name: 'Siddharth Nair',
     role: 'Striking & Kickboxing Coach',
     cert: 'WAKO National Medalist · K11 Certified',
     exp: '7 yrs experience',
@@ -27,7 +27,7 @@ const COACHES = [
     bio: 'Teaches crisp pad work, footwork and real-world self-defence without the ego — equally patient with first-timers and amateur fighters.',
   },
   {
-    name: 'Rituparna Sen',
+    name: 'Meera Joshi',
     role: 'Aerobics, Zumba & HIIT Lead',
     cert: 'ACE Group Fitness · Licensed Zumba Instructor',
     exp: '6 yrs experience',
@@ -35,7 +35,7 @@ const COACHES = [
     bio: 'Runs our packed ladies-only morning batch and high-energy evening cardio classes with infectious energy and joint-safe progressions.',
   },
   {
-    name: 'Debashis Kole',
+    name: 'Pranav Gokhale',
     role: 'Calisthenics & Athletic Conditioning',
     cert: 'Calisthenics & Mobility Specialist',
     exp: '5 yrs experience',
@@ -76,7 +76,7 @@ const VALUES = [
   {
     icon: HeartPulse,
     title: 'Consistency over shortcuts',
-    text: 'No crash diets or shady fat-burners. Just sustainable strength, conditioning and practical Bengali home-food nutrition guidance.',
+    text: 'No crash diets or shady fat-burners. Just sustainable strength, conditioning and practical home-cooked nutrition guidance.',
   },
   {
     icon: Sparkles,
@@ -88,13 +88,13 @@ const VALUES = [
 export default function About() {
   usePageTitle(
     'About Us & Our Coaches',
-    'Meet the certified coaches behind Trident Fitness Tarakeswar. Learn our story since 2019, explore our 4,500 sq. ft. facility, and see why 1,200+ locals train here.',
+    'Meet the certified coaches behind IronPeak Fitness Pune. Learn our story since 2019, explore our 4,500 sq. ft. facility, and see why 1,200+ locals train here.',
   )
 
   return (
     <>
-      <PageHeader crumb="About" title="Forged in" accent="Tarakeswar.">
-        Since {SITE.founded}, Trident Fitness has been Hooghly&apos;s home for serious, ego-free training — where three
+      <PageHeader crumb="About" title="Forged in" accent="Kothrud.">
+        Since {SITE.founded}, IronPeak Fitness has been Pune&apos;s home for serious, ego-free training — where three
         pillars meet under one roof: Strength, Stamina and Skill.
       </PageHeader>
 
@@ -102,14 +102,14 @@ export default function About() {
       <section className="py-24 sm:py-32">
         <div className="container-x grid items-center gap-12 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-6">
-            <SectionHeading eyebrow="Our story" title="Why the three" accent="prongs matter.">
-              Back in {SITE.founded}, anyone in Tarakeswar who wanted real kickboxing, CrossFit or calisthenics coaching
-              had to travel all the way towards Kolkata. Local gyms had treadmills and iron, but zero structure.
+            <SectionHeading eyebrow="Our story" title="Why the three" accent="pillars matter.">
+              Back in {SITE.founded}, anyone in Kothrud who wanted real kickboxing, CrossFit or calisthenics coaching
+              had to commute across town in peak traffic. Neighbourhood gyms had treadmills and iron, but zero structure.
             </SectionHeading>
             <Reveal delay={0.1} className="mt-6 space-y-4 text-base leading-relaxed text-mute">
               <p>
-                We built <strong className="text-bone">Trident Fitness</strong> right beside Tarakeswar Railway Station
-                with a simple belief: complete fitness stands on three prongs — <em className="text-bone not-italic">raw strength</em> to protect your joints and bones,{' '}
+                We built <strong className="text-bone">IronPeak Fitness</strong> right beside Vanaz Metro Station
+                with a simple belief: complete fitness stands on three pillars — <em className="text-bone not-italic">raw strength</em> to protect your joints and bones,{' '}
                 <em className="text-bone not-italic">cardiovascular stamina</em> for daily energy, and{' '}
                 <em className="text-bone not-italic">athletic skill</em> so your body moves the way it was meant to.
               </p>
@@ -147,7 +147,7 @@ export default function About() {
               <div className="absolute -inset-3 rotate-2 rounded-[2rem] border border-blaze/40" />
               <SmartImage
                 src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1000&q=75"
-                alt="Inside the Trident Fitness training floor in Tarakeswar"
+                alt="Inside the IronPeak Fitness training floor in Kothrud, Pune"
                 className="aspect-[4/3] rounded-[2rem]"
               />
             </div>

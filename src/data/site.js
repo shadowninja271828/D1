@@ -3,20 +3,20 @@
  * every component on the site picks it up automatically.
  */
 export const SITE = {
-  name: 'Trident Fitness',
+  name: 'IronPeak Fitness',
   tagline: 'Strength. Stamina. Skill.',
   founded: 2019,
-  phoneDisplay: '+91 98300 00000',
-  phoneHref: 'tel:+919830000000',
-  whatsappNumber: '919830000000', // country code + number, no "+" or spaces
-  email: 'hello@tridentfitness.in',
+  phoneDisplay: '+91 97418 52963',
+  phoneHref: 'tel:+919741852963',
+  whatsappNumber: '919741852963', // country code + number, no "+" or spaces
+  email: 'hello@ironpeakfit.in',
   address: {
-    line1: 'Station Road, Near Tarakeswar Railway Station',
-    line2: 'Tarakeswar, Hooghly, West Bengal 712410',
+    line1: '42 Cedar Plaza, 2nd Floor, Paud Road',
+    line2: 'Kothrud, Pune, Maharashtra 411038',
   },
   mapEmbedUrl:
-    'https://maps.google.com/maps?q=Tarakeswar+Railway+Station,+West+Bengal&t=&z=15&ie=UTF8&iwloc=&output=embed',
-  mapDirectionsUrl: 'https://www.google.com/maps/dir/?api=1&destination=Tarakeswar+Railway+Station,+West+Bengal',
+    'https://maps.google.com/maps?q=Vanaz+Metro+Station,+Kothrud,+Pune&t=&z=15&ie=UTF8&iwloc=&output=embed',
+  mapDirectionsUrl: 'https://www.google.com/maps/dir/?api=1&destination=Vanaz+Metro+Station,+Kothrud,+Pune',
   rating: { score: '4.9', count: '380+' },
   hours: [
     { day: 'Monday – Saturday', time: '5:30 AM – 10:00 PM' },
@@ -29,14 +29,14 @@ export const SITE = {
     youtube: 'https://youtube.com/',
   },
   grievanceOfficer: {
-    name: 'Subhajit Chatterjee',
+    name: 'Rohan Kulkarni',
     designation: 'Data Protection & Grievance Officer',
-    email: 'grievance@tridentfitness.in',
-    phoneDisplay: '+91 98300 00000',
-    phoneHref: 'tel:+919830000000',
+    email: 'privacy@ironpeakfit.in',
+    phoneDisplay: '+91 97418 52963',
+    phoneHref: 'tel:+919741852963',
     responseSlaDays: 7,
     resolutionSlaDays: 30,
-    address: 'Station Road, Near Tarakeswar Railway Station, Tarakeswar, Hooghly, West Bengal 712410',
+    address: '42 Cedar Plaza, 2nd Floor, Paud Road, Kothrud, Pune, Maharashtra 411038',
   },
   privacyNoticeVersion: '1.0 (DPDP-2023)',
 }
@@ -49,5 +49,5 @@ export const NAV_LINKS = [
 ]
 
 export const waLink = (
-  message = "Hi Trident Fitness, I'd like to book a free trial session.",
+  message = "Hi IronPeak Fitness, I'd like to book a free trial session.",
 ) => `https://wa.me/${SITE.whatsappNumber}?text=${encodeURIComponent(message)}`

@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Sun, Moon } from 'lucide-react'
 
-const STORAGE_KEY = 'trident-theme'
+const STORAGE_KEY = 'ironpeak-theme'
 
 function getInitialTheme() {
   if (typeof window === 'undefined') return 'dark'

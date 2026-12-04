@@ -26,13 +26,13 @@ const TIMETABLE = [
 export default function Services() {
   usePageTitle(
     'Training Programs & Class Schedule',
-    'Explore Kickboxing, CrossFit, HIIT, Calisthenics, Aerobics, Adult Sports and Strength Training at Trident Fitness Tarakeswar. View batches and pricing.',
+    'Explore Kickboxing, CrossFit, HIIT, Calisthenics, Aerobics, Adult Sports and Strength Training at IronPeak Fitness Pune. View batches and pricing.',
   )
 
   return (
     <>
       <PageHeader crumb="Programs" title="Seven disciplines." accent="One roof.">
-        Every class at Trident is coach-led, scaled to your current fitness level, and designed to build real capability.
+        Every class at IronPeak is coach-led, scaled to your current fitness level, and designed to build real capability.
         Jump straight to a discipline below or book a free trial in any batch.
       </PageHeader>
 
@@ -68,7 +68,7 @@ export default function Services() {
                   <div className="relative">
                     <SmartImage
                       src={program.image}
-                      alt={`${program.name} training at Trident Fitness Tarakeswar`}
+                      alt={`${program.name} training at IronPeak Fitness Pune`}
                       className="aspect-[4/3] rounded-2xl"
                     />
                     <span className="absolute top-4 left-4 grid h-12 w-12 place-items-center rounded-2xl bg-blaze text-ink shadow-lg">
@@ -128,7 +128,7 @@ export default function Services() {
                   <div className="mt-8 flex flex-wrap items-center gap-4">
                     <Button
                       href={waLink(
-                        `Hi Trident Fitness! I want to book a free trial for ${program.name} (${program.schedule}).`,
+                        `Hi IronPeak Fitness! I want to book a free trial for ${program.name} (${program.schedule}).`,
                       )}
                     >
                       <WhatsAppIcon /> Book {program.name} Trial
@@ -147,8 +147,8 @@ export default function Services() {
       {/* Weekly Timetable */}
       <section className="border-y border-line bg-coal py-24 sm:py-32" aria-labelledby="schedule-heading">
         <div className="container-x">
-          <SectionHeading eyebrow="Weekly batches" title="Built around" accent="Tarakeswar's clock.">
-            Early morning slots before the Kolkata local, ladies-only mid-morning sessions, and high-energy evening
+          <SectionHeading eyebrow="Weekly batches" title="Built around" accent="Pune's clock.">
+            Early morning slots before the Hinjewadi metro, ladies-only mid-morning sessions, and high-energy evening
             batches after work and college.
           </SectionHeading>
 

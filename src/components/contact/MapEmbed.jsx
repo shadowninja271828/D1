@@ -33,7 +33,7 @@ export default function MapEmbed({ className = '' }) {
     <div className={`group relative overflow-hidden rounded-3xl border border-line bg-steel bg-hatch ${className}`}>
       {allowed ? (
         <SafeEmbed
-          title="Trident Fitness location on Google Maps"
+          title="IronPeak Fitness location on Google Maps"
           src={SITE.mapEmbedUrl}
           fallbackUrl={SITE.mapDirectionsUrl}
           fallbackCtaLabel="Open in Google Maps"
@@ -55,7 +55,7 @@ export default function MapEmbed({ className = '' }) {
               <MapPin className="h-6 w-6" />
             </span>
           </div>
-          <h3 className="mt-4 font-display text-2xl text-bone uppercase">Find Us Near Tarakeswar Station</h3>
+          <h3 className="mt-4 font-display text-2xl text-bone uppercase">Find Us Near Vanaz Metro</h3>
           <p className="mt-1.5 max-w-xs text-xs font-medium text-bone/85">
             {SITE.address.line1}, {SITE.address.line2}
           </p>

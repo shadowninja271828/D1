@@ -17,11 +17,11 @@ const FAQS = [
   },
   {
     q: 'Do you have a separate batch or trainer for women?',
-    a: 'Yes! We run a dedicated ladies-only Aerobics & fitness batch every morning at 7:30 AM led by our female coach Rituparna, and women train across all our mixed morning and evening batches as well.',
+    a: 'Yes! We run a dedicated ladies-only Aerobics & fitness batch every morning at 7:30 AM led by our female coach Meera, and women train across all our mixed morning and evening batches as well.',
   },
   {
-    q: 'Where exactly are you located in Tarakeswar?',
-    a: 'We are on Station Road, a 2-minute walk from Tarakeswar Railway Station (Platform 1 exit towards the main road). Two-wheeler parking is available right in front of the building.',
+    q: 'Where exactly are you located in Kothrud?',
+    a: 'We are at 42 Cedar Plaza on Paud Road, a 2-minute walk from Vanaz Metro Station. Two-wheeler parking is available right in front of the building.',
   },
   {
     q: 'Can I pause my membership during exams or travel?',
@@ -34,13 +34,13 @@ export default function Contact() {
 
   usePageTitle(
     'Contact, Location & Free Trial Booking',
-    'Visit Trident Fitness on Station Road near Tarakeswar Railway Station. Check gym timings, get Google Maps directions, or book your free trial on WhatsApp.',
+    'Visit IronPeak Fitness on Paud Road near Vanaz Metro Station, Kothrud, Pune. Check gym timings, get Google Maps directions, or book your free trial on WhatsApp.',
   )
 
   return (
     <>
       <PageHeader crumb="Contact" title="Walk in." accent="Start today.">
-        Two minutes from Tarakeswar Railway Station. Drop by for a floor tour, call the front desk, or book your free
+        Two minutes from Vanaz Metro Station. Drop by for a floor tour, call the front desk, or book your free
         trial session on WhatsApp in 30 seconds.
       </PageHeader>
 
@@ -51,7 +51,7 @@ export default function Contact() {
         <div className="container-x grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-5">
             <SectionHeading eyebrow="FAQ" title="Got questions?" accent="Straight answers.">
-              Everything people usually ask before walking in for their first session at Trident.
+              Everything people usually ask before walking in for their first session at IronPeak.
             </SectionHeading>
           </div>
 

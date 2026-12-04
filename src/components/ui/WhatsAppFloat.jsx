@@ -8,7 +8,7 @@ export default function WhatsAppFloat() {
       href={waLink()}
       target="_blank"
       rel="noopener noreferrer"
-      aria-label="Chat with Trident Fitness on WhatsApp"
+      aria-label="Chat with IronPeak Fitness on WhatsApp"
       initial={{ scale: 0, opacity: 0 }}
       animate={{ scale: 1, opacity: 1 }}
       transition={{ delay: 1.2, type: 'spring', stiffness: 260, damping: 20 }}

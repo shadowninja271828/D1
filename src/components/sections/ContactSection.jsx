@@ -9,7 +9,7 @@ export default function ContactSection({ heading = true }) {
     <section id="contact" className="py-24 sm:py-32" aria-label="Location and contact">
       <div className="container-x">
         {heading && (
-          <SectionHeading eyebrow="Find us" title="Two minutes from" accent="Tarakeswar station.">
+          <SectionHeading eyebrow="Find us" title="Two minutes from" accent="Vanaz Metro.">
             Drop in for a tour, call the desk, or send us your details below — your first session is completely free.
           </SectionHeading>
         )}

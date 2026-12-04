@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { TridentMark } from './Logo.jsx'
+import { BrandMark } from './Logo.jsx'
 
 /**
  * Lazy-loaded image with a branded fallback: if the remote photo fails
@@ -12,7 +12,7 @@ export default function SmartImage({ src, alt, className = '', eager = false, si
     <div className={`relative overflow-hidden bg-steel bg-hatch ${className}`}>
       {state === 'error' ? (
         <div className="absolute inset-0 grid place-items-center text-blaze/30" role="img" aria-label={alt}>
-          <TridentMark className="h-16 w-16" />
+          <BrandMark className="h-16 w-16" />
         </div>
       ) : (
         <img

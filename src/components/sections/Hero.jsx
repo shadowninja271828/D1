@@ -34,7 +34,7 @@ export default function Hero() {
         aria-hidden="true"
         className="text-outline pointer-events-none absolute -bottom-6 left-1/2 -z-10 -translate-x-1/2 font-display text-[22vw] leading-none whitespace-nowrap text-bone/[0.05] uppercase select-none"
       >
-        Trident
+        IronPeak
       </span>
 
       <div className="container-x grid items-center gap-12 lg:grid-cols-12">
@@ -48,7 +48,7 @@ export default function Hero() {
               <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-blaze opacity-75 motion-reduce:hidden" />
               <span className="relative inline-flex h-2 w-2 rounded-full bg-blaze" />
             </span>
-            Now enrolling · Tarakeswar
+            Now enrolling · Kothrud, Pune
           </m.span>
 
           <h1 className="mt-6 font-display text-[17vw] leading-[0.88] uppercase sm:text-8xl xl:text-[8.5rem]">
@@ -67,7 +67,7 @@ export default function Hero() {
           </h1>
 
           <m.p {...fadeUp(0.45)} className="mt-6 max-w-xl text-base leading-relaxed text-bone/75 sm:text-lg">
-            Tarakeswar&apos;s all-in-one training ground. Kickboxing, CrossFit, HIIT, calisthenics, aerobics and adult
+            Kothrud&apos;s all-in-one training ground. Kickboxing, CrossFit, HIIT, calisthenics, aerobics and adult
             sports under one roof — with certified coaches who build a plan around <em className="text-bone not-italic font-semibold">your</em> body and{' '}
             <em className="text-bone not-italic font-semibold">your</em> schedule.
           </m.p>
@@ -110,7 +110,7 @@ export default function Hero() {
           <div className="absolute -inset-3 rotate-3 rounded-[2rem] border border-blaze/40" />
           <SmartImage
             src={HERO_IMG}
-            alt="Athlete training with heavy ropes at Trident Fitness"
+            alt="Athlete training with heavy ropes at IronPeak Fitness"
             eager
             className="aspect-[4/5] rounded-[2rem]"
           />

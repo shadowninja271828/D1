@@ -7,7 +7,7 @@ import usePageTitle from '../hooks/usePageTitle.js'
 export default function Terms() {
   usePageTitle(
     'Terms of Service & Data Protection Clause',
-    'Terms of Service, Gym Membership Rules, and DPDP Act (India) Data Protection Clause for Trident Fitness Tarakeswar.',
+    'Terms of Service, Gym Membership Rules, and DPDP Act (India) Data Protection Clause for IronPeak Fitness Pune.',
   )
 
   const go = SITE.grievanceOfficer
@@ -15,8 +15,8 @@ export default function Terms() {
   return (
     <>
       <PageHeader crumb="Terms of Service" title="Terms of Service &" accent="Data Protection.">
-        Governing your use of the Trident Fitness website, free trial bookings, and membership services in Tarakeswar,
-        Hooghly, West Bengal, including our mandatory Digital Personal Data Protection Act (DPDP Act, 2023) clause.
+        Governing your use of the IronPeak Fitness website, free trial bookings, and membership services in Kothrud,
+        Pune, Maharashtra, including our mandatory Digital Personal Data Protection Act (DPDP Act, 2023) clause.
       </PageHeader>
 
       <section className="py-16 sm:py-24">
@@ -47,7 +47,7 @@ export default function Terms() {
               By accessing this website or booking a free trial session at <strong className="text-bone">{SITE.name}</strong> ({SITE.address.line1}, {SITE.address.line2}), you agree to be bound by these Terms. Free trial sessions are
               limited to one (1) session per resident and require prior slot confirmation via our front desk. Minors
               under 18 years of age may train only after a parent or lawful guardian signs our physical consent and
-              par-Q health declaration at the Tarakeswar facility.
+              par-Q health declaration at the Kothrud, Pune facility.
             </p>
           </article>
 
@@ -146,7 +146,7 @@ export default function Terms() {
             <p className="text-sm leading-relaxed text-mute">
               These Terms are governed by the laws of India. Subject to the statutory jurisdiction of the Data
               Protection Board of India and the Appellate Tribunal (TDSAT) for matters arising under the DPDP Act, 2023,
-              the courts of competent jurisdiction in Hooghly, West Bengal shall have exclusive jurisdiction over any
+              the courts of competent jurisdiction in Pune, Maharashtra shall have exclusive jurisdiction over any
               contractual disputes.
             </p>
           </article>

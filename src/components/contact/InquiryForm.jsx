@@ -81,7 +81,7 @@ export default function InquiryForm() {
     })
 
     const msg = [
-      'Hi Trident Fitness! New trial enquiry from the website:',
+      'Hi IronPeak Fitness! New trial enquiry from the website:',
       `• Name: ${values.name.trim()}`,
       `• Phone: ${values.phone.trim()}`,
       `• Program: ${values.program}`,
@@ -236,7 +236,7 @@ export default function InquiryForm() {
                     className="mt-0.5 h-4 w-4 shrink-0 accent-blaze"
                   />
                   <span>
-                    <strong className="text-bone">[Required — Purpose 1: Trial Scheduling]</strong> I consent to Trident
+                    <strong className="text-bone">[Required — Purpose 1: Trial Scheduling]</strong> I consent to IronPeak
                     Fitness collecting my name, mobile number, and program preference to schedule my free trial via
                     WhatsApp/phone, in accordance with the{' '}
                     <Link to="/privacy" className="text-blaze underline">

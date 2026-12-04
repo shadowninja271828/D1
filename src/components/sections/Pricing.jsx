@@ -88,7 +88,7 @@ export default function Pricing() {
                 </ul>
 
                 <Button
-                  href={waLink(`Hi Trident Fitness! I'm interested in the ${plan.name} plan (${cycle}). Can I book a free trial first?`)}
+                  href={waLink(`Hi IronPeak Fitness! I'm interested in the ${plan.name} plan (${cycle}). Can I book a free trial first?`)}
                   variant={hl ? 'dark' : 'outline'}
                   className="mt-10 w-full"
                 >

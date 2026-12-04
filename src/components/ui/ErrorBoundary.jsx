@@ -20,7 +20,7 @@ export default class ErrorBoundary extends Component {
 
   componentDidCatch(error, info) {
     if (typeof console !== 'undefined' && console.error) {
-      console.error('[Trident ErrorBoundary]', error, info)
+      console.error('[IronPeak ErrorBoundary]', error, info)
     }
   }
 
@@ -49,7 +49,7 @@ export default class ErrorBoundary extends Component {
             <AlertTriangle className="h-7 w-7" />
           </span>
           <span className="mt-4 block text-xs font-semibold tracking-[0.22em] text-blaze uppercase">
-            {SITE.name} · Tarakeswar
+            {SITE.name} · Kothrud, Pune
           </span>
           <h1 className="mt-2 font-display text-4xl uppercase">Something interrupted this view</h1>
           <p className="mt-3 text-sm leading-relaxed text-mute">

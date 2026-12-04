@@ -22,7 +22,7 @@ export default function Footer() {
         <div className="lg:col-span-3">
           <Logo />
           <p className="mt-5 max-w-sm text-sm leading-relaxed text-mute">
-            Tarakeswar&apos;s all-in-one training ground since {SITE.founded}. Strength, stamina and skill — coached by
+            Kothrud, Pune&apos;s all-in-one training ground since {SITE.founded}. Strength, stamina and skill — coached by
             people who know your name and your goals.
           </p>
           <ul className="mt-6 flex gap-3">
@@ -70,7 +70,7 @@ export default function Footer() {
             <li>
               <button
                 type="button"
-                onClick={() => window.dispatchEvent(new CustomEvent('trident:open-consent-manager'))}
+                onClick={() => window.dispatchEvent(new CustomEvent('ironpeak:open-consent-manager'))}
                 className="text-left text-mute transition-colors hover:text-blaze"
               >
                 Manage Tracker Consent
@@ -162,7 +162,7 @@ export default function Footer() {
 
       <div className="border-t border-line">
         <div className="container-x flex flex-col items-center justify-between gap-3 py-6 text-xs text-mute sm:flex-row">
-          <p>© {year} Trident Fitness, Tarakeswar. All rights reserved.</p>
+          <p>© {year} IronPeak Fitness, Pune. All rights reserved.</p>
           <div className="flex flex-wrap items-center gap-4">
             <Link to="/privacy" className="hover:text-blaze">
               Privacy Notice (DPDP Act)

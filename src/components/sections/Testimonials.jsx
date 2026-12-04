@@ -21,8 +21,8 @@ export default function Testimonials({ limit = 6 }) {
       <div className="container-x">
         <div className="flex flex-col justify-between gap-10 lg:flex-row lg:items-end">
           <SectionHeading light eyebrow="Member stories" title="Real people." accent="Real results.">
-            From college students to 40-something business owners — here&apos;s what Tarakeswar says about training
-            at Trident.
+            From college students to 40-something business owners — here&apos;s what Kothrud says about training
+            at IronPeak.
           </SectionHeading>
 
           <Reveal delay={0.1} className="flex shrink-0 items-center gap-5 rounded-3xl border border-ink/10 bg-ink p-5 shadow-[0_20px_50px_-20px_rgba(0,0,0,0.25)]">

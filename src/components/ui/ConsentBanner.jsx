@@ -28,10 +28,10 @@ export default function ConsentBanner() {
       sync()
       setOpenManage(true)
     }
-    window.addEventListener('trident:open-consent-manager', openHandler)
+    window.addEventListener('ironpeak:open-consent-manager', openHandler)
     return () => {
       off()
-      window.removeEventListener('trident:open-consent-manager', openHandler)
+      window.removeEventListener('ironpeak:open-consent-manager', openHandler)
     }
   }, [])
 
@@ -104,7 +104,7 @@ export default function ConsentBanner() {
             <span>
               <strong className="text-bone">Strictly Necessary Local Storage (Always Active)</strong>
               <span className="block text-mute">
-                Stores your light/dark mode key (<code>trident-theme</code>) and your timestamped DPDP consent audit
+                Stores your light/dark mode key (<code>ironpeak-theme</code>) and your timestamped DPDP consent audit
                 receipts on your device. No data leaves your browser.
               </span>
             </span>
@@ -169,7 +169,7 @@ export default function ConsentBanner() {
             onClick={handleRejectNonEssential}
             className="rounded-full border border-line bg-ink px-4 py-2 text-xs font-semibold text-bone transition-colors hover:border-blaze"
           >
-            essential Only (Reject Trackers)
+            Essential Only (Reject Trackers)
           </button>
           <button
             type="button"

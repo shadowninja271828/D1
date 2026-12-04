@@ -1,7 +1,7 @@
 {
-  "name": "trident-fitness",
+  "name": "ironpeak-fitness",
   "version": "1.0.0",
-  "description": "Trident Fitness — gym website for Tarakeswar",
+  "description": "IronPeak Fitness — gym website for Kothrud, Pune",
   "scripts": {
     "dev": "vite",
     "build": "vite build",

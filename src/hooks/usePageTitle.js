@@ -1,6 +1,6 @@
 import { useEffect } from 'react'
 
-const BASE = 'Trident Fitness Tarakeswar'
+const BASE = 'IronPeak Fitness Pune'
 
 export default function usePageTitle(title, description) {
   useEffect(() => {

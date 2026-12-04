@@ -1,6 +1,6 @@
 import { ArrowLeft } from 'lucide-react'
 import Button from '../components/ui/Button.jsx'
-import { TridentMark } from '../components/ui/Logo.jsx'
+import { BrandMark } from '../components/ui/Logo.jsx'
 import usePageTitle from '../hooks/usePageTitle.js'
 
 export default function NotFound() {
@@ -11,7 +11,7 @@ export default function NotFound() {
       <div className="pointer-events-none absolute inset-0 bg-hatch" />
       <div className="container-x relative flex max-w-xl flex-col items-center text-center">
         <span className="grid h-16 w-16 place-items-center rounded-2xl bg-blaze/15 text-blaze">
-          <TridentMark className="h-9 w-9" />
+          <BrandMark className="h-9 w-9" />
         </span>
         <p className="mt-6 text-xs font-semibold tracking-[0.3em] text-blaze uppercase">Error 404</p>
         <h1 className="mt-3 font-display text-6xl uppercase sm:text-7xl">Missed the rack.</h1>

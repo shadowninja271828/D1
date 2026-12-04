@@ -18,7 +18,7 @@ const FEATURES = [
   {
     icon: CalendarDays,
     title: 'Batches that fit commuter life',
-    text: 'Opening at 5:30 AM so you can train before the morning local, with evening slots till 10 PM.',
+    text: 'Opening at 5:30 AM so you can train before the morning metro, with evening slots till 10 PM.',
   },
   {
     icon: Sparkles,
@@ -28,13 +28,13 @@ const FEATURES = [
 ]
 
 const STATS = [
-  { value: `${new Date().getFullYear() - SITE.founded}+`, label: 'Years in Tarakeswar' },
+  { value: `${new Date().getFullYear() - SITE.founded}+`, label: 'Years in Kothrud' },
   { value: '12', label: 'Certified coaches' },
   { value: '4,500', label: 'Sq. ft. training floor' },
   { value: '60+', label: 'Classes every week' },
 ]
 
-export default function WhyTrident() {
+export default function WhyIronPeak() {
   return (
     <section className="relative border-y border-line bg-coal py-24 sm:py-32" aria-labelledby="why-heading">
       <div className="container-x grid items-center gap-16 lg:grid-cols-2">
@@ -60,8 +60,8 @@ export default function WhyTrident() {
         </Reveal>
 
         <div className="order-1 lg:order-2">
-          <SectionHeading eyebrow="Why Trident" title="Not just a gym." accent="A training ground.">
-            We started Trident because Tarakeswar deserved more than a room full of machines. Here, every member gets
+          <SectionHeading eyebrow="Why IronPeak" title="Not just a gym." accent="A training ground.">
+            We started IronPeak because Kothrud deserved more than a room full of machines. Here, every member gets
             coaching, structure and a crew that notices when you don&apos;t show up.
           </SectionHeading>
 

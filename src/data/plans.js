@@ -26,7 +26,7 @@ export const PLANS = [
     highlight: true,
   },
   {
-    name: 'Trident',
+    name: 'Apex',
     blurb: 'All-access. Every class, every coach.',
     monthly: 2499,
     quarterly: 6499,

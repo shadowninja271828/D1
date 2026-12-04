@@ -103,7 +103,7 @@ export default function SafeEmbed({
           <span className="mt-3 text-[11px] font-semibold tracking-[0.22em] text-blaze uppercase">
             {SITE.name} · Location
           </span>
-          <h3 className="mt-1 font-display text-2xl text-bone uppercase">Near Tarakeswar Railway Station</h3>
+          <h3 className="mt-1 font-display text-2xl text-bone uppercase">Near Vanaz Metro Station</h3>
           <p className="mt-2 max-w-xs text-xs leading-relaxed text-mute">
             {SITE.address.line1}
             <br />

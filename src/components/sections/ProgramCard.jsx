@@ -10,7 +10,7 @@ export default function ProgramCard({ program }) {
       <div className="relative">
         <SmartImage
           src={image}
-          alt={`${name} class at Trident Fitness Tarakeswar`}
+          alt={`${name} class at IronPeak Fitness Pune`}
           className="aspect-[16/10] [&_img]:transition-transform [&_img]:duration-700 group-hover:[&_img]:scale-105"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-coal via-coal/20 to-transparent" />

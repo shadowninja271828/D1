@@ -159,7 +159,7 @@ export default function Navbar() {
                   onClick={() => setOpen(false)}
                   className="mt-4 block text-center text-sm text-mute transition-colors hover:text-blaze"
                 >
-                  {SITE.address.line1}, Tarakeswar
+                  {SITE.address.line1}, Pune
                 </a>
               </div>
             </div>

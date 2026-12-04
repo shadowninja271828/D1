@@ -1,7 +1,7 @@
 # Personal Data Breach Incident Response Runbook (DPDP Act, 2023 — India)
 
 > **[LEGAL & SECURITY REVIEW REQUIRED]**
-> This runbook is drafted for **Trident Fitness, Tarakeswar** in compliance with **Section 8(5) and Section 8(6) of the Digital Personal Data Protection Act, 2023 (No. 22 of 2023)** ("DPDP Act"), existing **CERT-In Directions of 28 April 2022** (Section 70B of the Information Technology Act, 2000), and draft DPDP Rules. Must be reviewed by Indian legal counsel before adoption.
+> This runbook is drafted for **IronPeak Fitness, Kothrud, Pune** in compliance with **Section 8(5) and Section 8(6) of the Digital Personal Data Protection Act, 2023 (No. 22 of 2023)** ("DPDP Act"), existing **CERT-In Directions of 28 April 2022** (Section 70B of the Information Technology Act, 2000), and draft DPDP Rules. Must be reviewed by Indian legal counsel before adoption.
 
 ---
 
@@ -30,8 +30,8 @@ Unlike certain foreign frameworks that exempt minor breaches, **Section 8(6) of 
 
 | Role | Designated Officer | Contact |
 | :--- | :--- | :--- |
-| **Incident Commander & Data Protection / Grievance Officer** | Subhajit Chatterjee | `grievance@tridentfitness.in` · `+91 98300 00000` |
-| **Front-Desk / WhatsApp Device Custodian** | Shift Manager on Duty | Station Road, Tarakeswar, Hooghly 712410 |
+| **Incident Commander & Data Protection / Grievance Officer** | Rohan Kulkarni | `privacy@ironpeakfit.in` · `+91 97418 52963` |
+| **Front-Desk / WhatsApp Device Custodian** | Shift Manager on Duty | 42 Cedar Plaza, 2nd Floor, Paud Road, Kothrud, Pune 411038 |
 | **External Legal Counsel (DPDP Act)** | `[TO BE APPOINTED BY MANAGEMENT]` | `[COUNSEL EMAIL / PHONE]` |
 | **Cloud / Hosting Providers** | Vercel Security / GitHub Support / Meta WhatsApp Business Support | See vendor portals |
 
@@ -43,7 +43,7 @@ Unlike certain foreign frameworks that exempt minor breaches, **Section 8(6) of 
 1. **Log T0 (Timestamp of Discovery):** Record the exact IST timestamp (`YYYY-MM-DD HH:MM:SS +05:30`) when the breach was detected or reported.
 2. **Isolate Affected Systems:**
    - **If WhatsApp Business device / front-desk phone is lost, stolen, or compromised:** Immediately revoke all linked WhatsApp Web/Desktop sessions, lock the SIM card with the telecom operator, remotely wipe the handset via Android Find My Device / iCloud, and rotate 2FA PINs.
-   - **If email account (`hello@` / `grievance@`) or member spreadsheet is compromised:** Revoke active OAuth tokens/sessions, force password reset, enable hardware/TOTP MFA, and revoke shared drive links.
+   - **If email account (`hello@` / `privacy@`) or member spreadsheet is compromised:** Revoke active OAuth tokens/sessions, force password reset, enable hardware/TOTP MFA, and revoke shared drive links.
    - **If website repository / hosting (Vercel / GitHub) is compromised:** Rotate GitHub Personal Access Tokens and Vercel deployment keys, inspect recent commits on `main` and `gh-pages`, and roll back to the last verified commit hash.
 3. **Preserve Forensic Evidence:** Do **not** delete logs. Export Vercel access logs, GitHub audit logs, and WhatsApp session history for forensic review.
 4. **6-Hour CERT-In Check:** If the incident involves unauthorised access to IT systems, identity theft, or data breach falling under the CERT-In Mandate, submit the initial 6-hour report to `incident@cert-in.org.in`.
@@ -76,10 +76,10 @@ FILING TYPE: [ ] Initial Intimation (Within 24h)   [X] Detailed 72-Hour Statutor
 DATE & TIME OF FILING (IST): [YYYY-MM-DD HH:MM IST]
 
 1. DETAILS OF DATA FIDUCIARY:
-   • Name of Data Fiduciary: Trident Fitness
-   • Postal Address: Station Road, Near Tarakeswar Railway Station, Tarakeswar, Hooghly, West Bengal 712410
-   • Data Protection & Grievance Officer: Subhajit Chatterjee
-   • Email & Telephone: grievance@tridentfitness.in | +91 98300 00000
+   • Name of Data Fiduciary: IronPeak Fitness
+   • Postal Address: 42 Cedar Plaza, 2nd Floor, Paud Road, Kothrud, Pune, Maharashtra 411038
+   • Data Protection & Grievance Officer: Rohan Kulkarni
+   • Email & Telephone: privacy@ironpeakfit.in | +91 97418 52963
 
 2. BREACH TIMELINE:
    • Date & Time of Occurrence (Estimated): [YYYY-MM-DD HH:MM IST]
@@ -110,11 +110,11 @@ DATE & TIME OF FILING (IST): [YYYY-MM-DD HH:MM IST]
    • Copy of User Notice Attached: [Yes — Annexure 1]
 
 DECLARATION:
-I hereby declare on behalf of Trident Fitness that the particulars furnished above are true and complete to the best of my knowledge and belief.
+I hereby declare on behalf of IronPeak Fitness that the particulars furnished above are true and complete to the best of my knowledge and belief.
 
 Signature: ___________________________
-Name: Subhajit Chatterjee
-Designation: Data Protection & Grievance Officer, Trident Fitness
+Name: Rohan Kulkarni
+Designation: Data Protection & Grievance Officer, IronPeak Fitness
 ```
 
 ---
@@ -122,14 +122,14 @@ Designation: Data Protection & Grievance Officer, Trident Fitness
 ## 5. Template B: Personal Data Breach Notice to Affected Data Principals (Users)
 
 > **[LEGAL REVIEW — DRAFT TEMPLATE UNDER SECTION 8(6) OF THE DPDP ACT, 2023]**
-> *Note: Under Section 5(3) and Section 8(6), user communications must be in clear, plain language, and made available in English and regional Eighth Schedule languages (e.g., Bengali / Hindi) where applicable.*
+> *Note: Under Section 5(3) and Section 8(6), user communications must be in clear, plain language, and made available in English and regional Eighth Schedule languages (e.g., Marathi / Hindi) where applicable.*
 
 ```text
-SUBJECT: Important Security Notice Regarding Your Personal Data — Trident Fitness Tarakeswar
+SUBJECT: Important Security Notice Regarding Your Personal Data — IronPeak Fitness Pune
 
 Dear [Name of Member / Trial Applicant],
 
-We are writing to inform you of a personal data security incident at Trident Fitness, Tarakeswar, in accordance with Section 8(6) of the Digital Personal Data Protection Act, 2023 (India).
+We are writing to inform you of a personal data security incident at IronPeak Fitness, Kothrud, Pune, in accordance with Section 8(6) of the Digital Personal Data Protection Act, 2023 (India).
 
 1. WHAT HAPPENED
 On [Date] at approximately [Time IST], we detected [plain-language description, e.g., unauthorized access to our front-desk inquiry register / loss of a password-protected reception device used for WhatsApp trial scheduling].
@@ -148,20 +148,20 @@ No bank account numbers, UPI PINs, credit/debit card details, or Aadhaar numbers
   • We have implemented [specific technical fix] to prevent a recurrence.
 
 4. WHAT YOU CAN DO TO PROTECT YOURSELF
-  • Be cautious of unsolicited phone calls, WhatsApp messages, or SMS claiming to be from Trident Fitness asking for OTPs, UPI payments, or personal documents. Trident Fitness never asks for OTPs or online payment links over unsolicited messages.
-  • You may exercise your statutory rights (including immediate erasure of your data or withdrawal of consent) at any time at: https://shadowninja271828.github.io/D1/privacy#data-rights
+  • Be cautious of unsolicited phone calls, WhatsApp messages, or SMS claiming to be from IronPeak Fitness asking for OTPs, UPI payments, or personal documents. IronPeak Fitness never asks for OTPs or online payment links over unsolicited messages.
+  • You may exercise your statutory rights (including immediate erasure of your data or withdrawal of consent) at any time via our Privacy Notice Data Rights Form (/privacy#data-rights).
 
 5. CONTACT OUR GRIEVANCE OFFICER
 If you have any questions, concerns, or wish to register a grievance regarding this incident, please contact our Data Protection & Grievance Officer directly:
-  • Name: Subhajit Chatterjee (Data Protection & Grievance Officer)
-  • Email: grievance@tridentfitness.in
-  • Phone: +91 98300 00000
-  • Address: Station Road, Near Tarakeswar Railway Station, Tarakeswar, Hooghly, West Bengal 712410
+  • Name: Rohan Kulkarni (Data Protection & Grievance Officer)
+  • Email: privacy@ironpeakfit.in
+  • Phone: +91 97418 52963
+  • Address: 42 Cedar Plaza, 2nd Floor, Paud Road, Kothrud, Pune, Maharashtra 411038
 
 We sincerely apologise for the inconvenience and concern this incident may cause.
 
 Sincerely,
-Subhajit Chatterjee
+Rohan Kulkarni
 Data Protection & Grievance Officer
-Trident Fitness, Tarakeswar
+IronPeak Fitness, Kothrud, Pune
 ```
